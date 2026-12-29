@@ -374,6 +374,7 @@ Name    |    Description
 [0DIN Blog](https://0din.ai/blog) | Disclosures and write-ups of real AI vulnerabilities from Mozilla's bug-bounty program.
 [Indirect Prompt Injection (Greshake et al.)](https://github.com/greshake/llm-security) | Canonical research repo for indirect prompt injection.
 [HackerOne x HTB AI Red Team CTF debrief](https://www.hackthebox.com/blog/ai-red-teaming-ctf) | Lessons from 200+ players in a live LLM jailbreak CTF, mapped to OWASP LLM Top 10.
+[MCP Server Security Checklist (Hackerbane)](https://hackerbane.com/research/mcp-server-security-checklist) | Practical code-level checklist for securing MCP servers and tool-calling agents (Host/Origin checks, subprocess argument termination, canonical symlink containment, DNS-pinned SSRF), grounded in merged security fixes.
 
 #### Awesome Lists
 Name    |    Description
